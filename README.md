@@ -1,4 +1,4 @@
-# 🐍 Python Programming | Daily Practice 🚀
+# 🐍 Python Programming and AIDS with GenAI | Daily Practice 🚀
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white)
 ![Learning](https://img.shields.io/badge/Status-Actively%20Learning-brightgreen?style=for-the-badge)
