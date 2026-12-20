@@ -1,0 +1,10 @@
+Data = (10,20,30,40)
+
+print(Data)
+
+Data[0] = 11  # Error karn tuple const asto tayte change nahi hou shakt
+Data[1] = 21  # Error
+
+Data.append(50) # Error
+
+print(Data)
