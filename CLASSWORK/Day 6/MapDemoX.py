@@ -7,11 +7,11 @@ def main():
 
     print("Input data : ",Data)
 
-    FData = list(filter(CheckEven,Data))    #Filter means apen je filter lavla ahe tay nusar ale la data manje filter
+    FData = list(filter(CheckEven,Data))   #Filter means apen je filter lavla ahe tay nusar ale la data manje filter
 
     print("Data after filter : ",FData)
 
-    MData = list(map(Increment,FData))    #map manje eksath kahi operation karaych asle ter use hoto
+    MData = list(map(Increment,FData))    #map manje eksath kahi operation karaych asle ter use hoto.
 
     print("Data after map : ",MData)
 
