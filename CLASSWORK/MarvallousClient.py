@@ -11,7 +11,7 @@ def main():
 
     print("Input data : ",Data)
 
-    Fdata = list(filterX(CheckEven, Data)) #filterX(kay kam kraych, kashavar kam kraych )
+    Fdata = list(filterX(CheckEven, Data)) #filterX    (kay kam kraych, kashavar kam kraych )
 
     print("Data after filter : ", Fdata)  #2,4,6,8
 
